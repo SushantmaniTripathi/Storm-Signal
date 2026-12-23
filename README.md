@@ -252,7 +252,7 @@ deployment/
 
 | Metric                            | Value       |
 | --------------------------------- | ----------- |
-| Sentiment Classification Accuracy | 94.1%       |
+| Sentiment Classification Accuracy | 60.1%       |
 | Average Inference Latency         | 180ms       |
 | Alert Trigger Speed               | < 2 sec     |
 | Concurrent Streams Processed      | 10,000+/min |
