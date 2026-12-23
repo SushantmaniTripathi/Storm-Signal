@@ -255,7 +255,7 @@ deployment/
 | Sentiment Classification Accuracy | 60.1%       |
 | Average Inference Latency         | 180ms       |
 | Alert Trigger Speed               | < 2 sec     |
-| Concurrent Streams Processed      | 10,000+/min |
+| Concurrent Streams Processed      | 1000+/min |
 | LLM Response Generation           | 1.3 sec     |
 | Data Pipeline Availability        | 99.8%       |
 
@@ -271,7 +271,7 @@ Built streaming architecture for continuous customer data ingestion.
 
 Fine-tuned transformer model for domain-specific sentiment detection.
 
-### Automated AI Response Generation
+### Automated AI Response Generation 
 
 Integrated LLM pipeline for contextual customer response suggestions.
 
